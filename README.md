@@ -8,7 +8,7 @@ An interactive 2-page Power BI dashboard built on the **Maven Analytics Spotify 
 ![Page 1](page1.png)
 
 ### Page 2: Skip & Platform Behavior Deep Dive
-![Page 2](page2.png)
+![Page 2](page.png)
 
 ## Data Cleaning & Modeling Decisions
 * **Noise Filtering:** Removed plays shorter than `[5 seconds]` to exclude accidental skips and align with Python EDA.
